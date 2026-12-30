@@ -1,0 +1,13 @@
+TEST 1: No team argument
+Usage: sudo ./backup.sh team
+
+TEST 2: Non-existing team
+/srv/nothing does not exist
+
+TEST 3: Sales backup
+tar: Removing leading `/' from member names
+Backup saved to /srv/backups/sales150_2026-12-30.tar.gz
+
+TEST 4: Backup contents
+srv/sales150/
+srv/sales150/target.txt
