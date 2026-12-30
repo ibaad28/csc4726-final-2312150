@@ -1,0 +1,2 @@
+30 2 * * * /bin/bash /home/ibaad/csc4726-final-2312150/backup.sh sales150
+30 2 * * * /bin/bash /home/ibaad/csc4726-final-2312150/backup.sh hr150
