@@ -1,0 +1,7 @@
+uid=1001(ali150) gid=1001(sales150) groups=1001(sales150)
+uid=1002(sara150) gid=1001(sales150) groups=1001(sales150)
+uid=1003(omar150) gid=1002(hr150) groups=1002(hr150)
+uid=1004(zara150) gid=1002(hr150) groups=1002(hr150)
+drwx------ 2 root root     4096 Dec 30 22:38 /srv/backups
+drwxrws--- 2 root hr150    4096 Dec 30 22:38 /srv/hr150
+drwxrws--- 2 root sales150 4096 Dec 30 22:38 /srv/sales150
